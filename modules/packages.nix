@@ -45,6 +45,9 @@ in
     wmenu
     jdk21
     superfile
+    pear-desktop
+    lazygit
+    tldr
     appimage-run
     unstable.discord
     localsend
