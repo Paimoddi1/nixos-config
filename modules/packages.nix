@@ -10,7 +10,6 @@ let
     system = pkgs.system;
     config.allowUnfree = true;
   };
-  hypr-packages = inputs.hyprland.packages.x86_64-linux;
   autostart = import ../scripts/autostart.nix { inherit pkgs; };
 
 in
@@ -24,6 +23,8 @@ in
     hyprpicker
     nwg-look
     sddm-astronaut
+    hyprshot
+    claude-code
     inputs.lazyvim.packages.x86_64-linux.default
     inputs.mangowm.packages.x86_64-linux.default
     #terminal
@@ -31,6 +32,7 @@ in
     fastfetch
     unstable.kitty
     man
+    bottles
     fish
     peaclock
     sl
@@ -40,14 +42,16 @@ in
     lua
     unzip
     tree
+    inputs.riff.packages.x86_64-linux.default
     #misc
     rofi
     wmenu
     jdk21
-    superfile
-    pear-desktop
+    unstable.superfile
     lazygit
     tldr
+    nerdfetch
+    fzf
     appimage-run
     unstable.discord
     localsend
@@ -64,6 +68,9 @@ in
     krita
     obsidian
     unstable.yt-dlp
+    python3
+    unstable.telegram-desktop
+    unstable.drift
     #audio
     xfburn
     nicotine-plus
@@ -82,7 +89,6 @@ in
   ];
 
   programs.firefox.enable = true;
-  programs.hyprland.enable = true;
   programs.dconf.enable = true;
   programs.mangowc.enable = true;
 }

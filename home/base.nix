@@ -6,9 +6,12 @@
 }:
 
 {
-  home.username = "paimoddi";
-  home.homeDirectory = "/home/paimoddi";
-  home.stateVersion = "26.05";
+  home = {
+    username = "paimoddi";
+    homeDirectory = "/home/paimoddi";
+    stateVersion = "26.05";
+    enableNixpkgsReleaseCheck = false;
+  };
 
   imports = [
     ./lazyvim.nix
@@ -18,6 +21,7 @@
     ./kitty.nix
     ./mango.nix
     ./fish.nix
+    ./superfile.nix
   ];
 
   programs.home-manager.enable = true;

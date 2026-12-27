@@ -86,11 +86,11 @@
       disable_trackpad = true;
       #LOOK N FEEL
       #blur
-      blur = 0;
+      blur = 1;
       blur_layer = 1;
       blur_optimized = 1;
       blur_params_num_passes = 2;
-      blur_params_radius = 5;
+      blur_params_radius = 3;
       blur_params_noise = 0.02;
       blur_params_brightness = 0.9;
       blur_params_contrast = 0.9;
@@ -103,7 +103,7 @@
       shadows_blur = 15;
       shadows_position_x = 0;
       shadows_position_y = 0;
-      shadowscolor = "0x000000ff";
+      shadows_color = "#FFFFFF";
       #animationss
       animations = 1;
       layer_animations = 1;
@@ -116,8 +116,8 @@
       tag_animation_direction = 1;
       zoom_initial_ratio = 0.3;
       zoom_end_ratio = 0.7;
-      fadein_begin_opacity = 0.6;
-      fadeout_begin_opacity = 0.8;
+      fade_in_begin_opacity = 0.6;
+      fade_out_begin_opacity = 0.8;
       animation_duration_move = 500;
       animation_duration_open = 400;
       animation_duration_tag = 350;
@@ -127,34 +127,34 @@
       animation_curve_tag = "0.46,1.0,0.29,1";
       animation_curve_close = "0.08,0.92,0,1";
       #altro
-      gappih = 5;
-      gappiv = 5;
-      gappoh = 5;
-      gappov = 5;
-      borderpx = 4;
+      gap_inner_horizontal = 5;
+      gap_inner_vertical = 5;
+      gap_outer_horizontal = 5;
+      gap_outer_vertical = 5;
+      border_px = 4;
       no_border_when_single = 0;
-      focuscolor = "#ffba08";
+      focus_color = "0xee9b00ff";
       #MONITOR E LAYOUT
       #monitor
-      monitorrule = [
+      monitor_rule = [
         "name:eDP-1,height:1080,width:1920,refresh:60,x:1920,y:0"
         "name:HDMI-A-2,height:1080,width:1920,refresh:60,x:0,y:0"
       ];
       #impostazioni master layout
       new_is_master = 0;
       #tagrules
-      tagrule = [
-        "id:5,layout_name:tile"
-        "id:6,layout_name:tile"
-        "id:7,layout_name:tile"
-        "id:1,layout_name:tile"
-        "id:2,layout_name:tile"
-        "id:3,layout_name:tile"
-        "id:4,layout_name:tile"
-        "id:8,layout_name:tile"
-        "id:9,layout_name:tile"
-
-      ];
+      #   tagrule = [
+      #    "id:5,layout_name:tile"
+      #    "id:6,layout_name:tile"
+      #    "id:7,layout_name:tile"
+      #    "id:1,layout_name:tile"
+      #    "id:2,layout_name:tile"
+      #    "id:3,layout_name:tile"
+      #    "id:4,layout_name:tile"
+      #    "id:8,layout_name:tile"
+      #    "id:9,layout_name:tile"
+      #
+      #  ];
 
     };
 

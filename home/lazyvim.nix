@@ -7,6 +7,8 @@
 
   programs.neovim = {
     enable = true;
+    extraConfig = "set norelativenumber";
+
     plugins = with pkgs.vimPlugins; [
       nvim-treesitter.withAllGrammars
       telescope-nvim

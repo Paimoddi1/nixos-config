@@ -6,7 +6,8 @@
 }:
 {
   imports = [
-    inputs.home-manager.nixosModules.home-manager
+    inputs.home-manager.n
+    ./base.nix
   ];
   home-manager = {
     useGlobalPkgs = true;
@@ -14,7 +15,7 @@
     useUserPackages = true;
     extraSpecialArgs = { inherit inputs; };
     users = {
-      paimoddi = import ../home/base.nix;
+      paimoddi = import ./base.nix;
     };
   };
 }

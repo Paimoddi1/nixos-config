@@ -8,11 +8,13 @@
 {
   programs.git = {
     enable = true;
-    userName = "Francescotinti";
-    userEmail = "fratinti@proton.me";
-    extraConfig = {
-      core.editor = "neovim";
-      init.defaultBranch = "main";
+    settings = {
+      user = {
+        name = "Francescotinti";
+        email = "fratinti@proton.me";
+        core.editor = "neovim";
+        init.defaultBranch = "main";
+      };
     };
   };
 }

@@ -15,6 +15,8 @@
   services.printing.enable = true;
   services.gvfs.enable = true;
   services.udisks2.enable = true;
+  hardware.enableAllFirmware = true;
+  hardware.firmware = [ pkgs.sof-firmware ];
 
   services.xserver.enable = true;
   services.xserver.xkb = {

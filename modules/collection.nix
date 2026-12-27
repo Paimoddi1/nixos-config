@@ -11,6 +11,6 @@
     ./local.nix
     ./network.nix
     ./services.nix
-    ./home.nix
+    #./home.nix
   ];
 }
